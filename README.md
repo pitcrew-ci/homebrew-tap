@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/brand/banner-dark.svg">
+  <img src=".github/brand/banner.svg" alt="PitCrew homebrew-tap" width="100%">
+</picture>
+
 # PitCrew Homebrew tap
 
 Install `pit` on macOS or Linux:
