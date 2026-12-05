@@ -1,9 +1,9 @@
 # PitCrew Homebrew tap
 
-Install `pit`:
+Install `pit` on macOS or Linux:
 
 ```sh
-brew install pitcrew-ci/tap/pit
+brew install --cask pitcrew-ci/tap/pit
 ```
 
-The pit release workflow updates this tap. Do not edit the files in `Formula/` by hand.
+The pit release workflow updates this tap. Do not edit the files in `Casks/` by hand.
